@@ -57,8 +57,10 @@ already installed before the UI script makes this decision, so forcing
 | File | What it is |
 | --- | --- |
 | `Delta-keyless.lua` | Patched Android UI (`Gloop/scripts/ui/Delta.lua`, service 6). |
+| `Delta-VNG-keyless.lua` | Patched VNG UI (`Gloop/scripts/ui/Delta_VNG.lua`, service 6, sha `dc1f550b...`). |
 | `Delta-ios-keyless.lua` | Patched iOS UI (`Gloop/scripts/ui/Delta_ios.lua`, service 8). |
 | `deltax-keyless.lua` | Single-file loader with the patched Android UI embedded as a Lua long string. |
+| `deltax-vng-keyless.lua` | Single-file loader with the patched VNG UI embedded (hooks `Goober2112/Gloop/.../Delta_VNG` fetch URLs). |
 | `patch_delta.py` | Regenerates keyless builds from any Delta/Deltax UI Lua snapshot. |
 
 ## Patches applied
